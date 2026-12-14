@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">UniTask</title>
+  <desc id="desc">Agenda de entregas escolares. HTML   /   CSS   /   JavaScript</desc>
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#ffda62" opacity=".24"/></pattern>
+    <linearGradient id="fade"><stop stop-color="#142357"/><stop offset="1" stop-color="#142357" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="22" fill="#142357"/>
+  <rect width="510" x="670" y="12" height="296" fill="url(#dots)"/>
+  <rect width="230" x="669" height="320" fill="url(#fade)"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <path stroke="#ffda62" stroke-width="7" stroke-linecap="round" d="M64 60h47"/>
+    <text x="62" y="150" font-size="76" font-weight="700" fill="#fff" letter-spacing="-3">UniTask</text>
+    <text x="65" y="201" font-size="30" fill="#ebf1f7">Agenda de entregas escolares</text>
+    <text x="66" y="263" font-size="21" font-weight="600" fill="#ffda62" xml:space="preserve">HTML   /   CSS   /   JavaScript</text>
+  </g>
+  <g transform="translate(948 160)" fill="none" stroke="#ffda62" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-8)"><rect x="-101" y="-89" width="202" height="190" rx="20" fill="#142357"/><path d="M-101-44h202M-62-107v34m124-34v34" stroke-width="8"/><rect x="-77" y="-22" width="19" height="17" rx="4" fill="#ffda62" opacity="1"/><rect x="-32" y="-22" width="19" height="17" rx="4" fill="#ffda62" opacity="0.42"/><rect x="13" y="-22" width="19" height="17" rx="4" fill="#ffda62" opacity="0.42"/><rect x="58" y="-22" width="19" height="17" rx="4" fill="#ffda62" opacity="1"/><rect x="-77" y="15" width="19" height="17" rx="4" fill="#ffda62" opacity="0.42"/><rect x="-32" y="15" width="19" height="17" rx="4" fill="#ffda62" opacity="0.42"/><rect x="13" y="15" width="19" height="17" rx="4" fill="#ffda62" opacity="1"/><rect x="58" y="15" width="19" height="17" rx="4" fill="#ffda62" opacity="0.42"/><rect x="-77" y="52" width="19" height="17" rx="4" fill="#ffda62" opacity="0.42"/><rect x="-32" y="52" width="19" height="17" rx="4" fill="#ffda62" opacity="1"/><rect x="13" y="52" width="19" height="17" rx="4" fill="#ffda62" opacity="0.42"/><circle cx="82" cy="65" r="42" fill="#ffda62"/><path stroke="#142357" stroke-width="9" d="M62 64l14 13 24-28"/></g>
+  </g>
+</svg>

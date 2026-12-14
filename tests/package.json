@@ -1,0 +1,10 @@
+{
+  "name": "unitask-browser-tests",
+  "private": true,
+  "scripts": {
+    "test": "node --test agenda.test.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  }
+}
